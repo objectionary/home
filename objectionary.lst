@@ -89,6 +89,7 @@ objects/string/is-ascii.eo
 objects/string/contains-any.eo
 objects/string/last-index-of.eo
 objects/string/split.eo
+objects/string/printf/spec.eo
 objects/string/ends-with.eo
 objects/string/contains.eo
 objects/string/starts-with.eo
@@ -101,6 +102,7 @@ objects/string/as-number.eo
 objects/string/trimmed.eo
 objects/string/at.eo
 objects/string/english.eo
+objects/string/regex/pattern.eo
 objects/string/index-of.eo
 objects/string/trimmed-right.eo
 objects/string/printf.eo
