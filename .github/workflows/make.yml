@@ -40,7 +40,7 @@ jobs:
     permissions:
       actions: read
     steps:
-      - uses: yegor256/terald-action@ee56d2352e79069f2f55898bdfb25d8351e1ba70  # master
+      - uses: yegor256/terald-action@97c0967a2dcbdf997790b6f35657c92ca5b5eae7  # master
         with:
           token: ${{ secrets.TELEGRAM_TOKEN }}
           chat: -1004371404002
